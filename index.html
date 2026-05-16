@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DREAD_OS v1.0.4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CRT Screen Effects -->
+    <div class="noise"></div>
+    <div class="overlay"></div>
+
+    <div class="terminal">
+        <!-- Boot Sequence Output -->
+        <div id="history">
+            <div class="line green">DREAD_OS(R) Terminal Link Activated...</div>
+            <div class="line green">Loading core matrix modules... SUCCESS.</div>
+            <div class="line red">WARNING: Unauthorized access is logged.</div>
+            <div class="line">Type <span class="command-highlight">'help'</span> to see available system overrides.</div>
+            <div class="line">&nbsp;</div>
+        </div>
+
+        <!-- Interactive Command Line -->
+        <div class="input-line">
+            <span class="prompt">guest@dread_os:~#</span>
+            <input type="text" id="texter" autofocus autocomplete="off" autocapitalize="none">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
